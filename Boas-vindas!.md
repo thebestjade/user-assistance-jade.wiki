@@ -18,7 +18,7 @@ Texto.
 
 <div align="left">
       <a href="https://www.youtube.com/watch?v=EpoGxJXkn5A">
-         <img src="https://img.youtube.com/vi/v=EpoGxJXkn5A.jpg" style="width:100%;">
+         <img src="https://img.youtube.com/vi/EpoGxJXkn5A/0.jpg" style="width:100%;">
       </a>
 </div>
 
