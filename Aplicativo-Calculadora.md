@@ -14,7 +14,7 @@ Sua tela é composta por números, operadores e outras funcionalidades avançada
 | + | Sinal de soma |
 | - | Sinal de subtração |
 | x | Sinal de multiplicação |
-| .|. | Sinal de divisão |
+| / | Sinal de divisão |
 | % | Sinal de porcentagem |
 | X^y | Tecla para calcular exponenciação|
 | √X | Tecla para calcular a raiz quadrada |
