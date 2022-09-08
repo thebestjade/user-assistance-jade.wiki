@@ -1,7 +1,9 @@
 ## Definição
 
 Calculadora é um aplicativo disponível em aparelhos celulares que permite obter o resultado de cálculos básicos ou complexos, por meio de um programa computacional.
-Sua tela é composta por números, operadores e outras funcionalidades avançadas ([para saber mais](https://support.google.com/android/answer/6223877?hl=pt-BR))
+Sua tela é composta por números, operadores e outras funcionalidades avançadas.
+
+[Para saber mais.](https://support.google.com/android/answer/6223877?hl=pt-BR)
 
 ![Imagem do app calculadora](https://github.com/thebestjade/user-assistance-jade/blob/main/app-calculadora.webp)
 
