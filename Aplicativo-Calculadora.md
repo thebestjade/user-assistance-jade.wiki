@@ -23,7 +23,8 @@ Você gostaria de saber quanto vai custar seu pedido numa lanchonete:
 * Uma xícara de café expresso - 3,00 reais;
 * Cinco cookies com gostas de chocolates - 5,00 reais.
 
-Para isso, você quer usar o aplicativo Calculadora em seu celular, mas não sabe como. Porém, esperto como é, você primeiro seguiu todo o passo a passo listado acima(link), para então seguir os descritos a seguir:
+Para isso, você quer usar o aplicativo Calculadora em seu celular, mas não sabe como. Porém, esperto como é, você primeiro seguiu todo o passo a passo [listado acima](#Como-usar), para então seguir os descritos a seguir:
+
 1. Clicar na tecla de número 3;
 2. Clicar na tecla do operador de soma (+);
 3. Clicar na tecla de número 5;
