@@ -7,6 +7,18 @@ Sua tela é composta por números, operadores e outras funcionalidades avançada
 
 ## Glossário
 
+|Operadores/símbolos | Descrição|
+-- | --
+| + | Sinal de soma |
+| - | Sinal de subtração |
+| x | Sinal de multiplicação |
+| .|. | Sinal de divisão |
+| % | Sinal de porcentagem |
+| X^y | Tecla para calcular exponenciação|
+| √X | Tecla para calcular a raiz quadrada |
+| X! | Tecla para calcular fatorial|
+| C | Tecla para apagar toda a operação |
+| = | Tecla para obter o resultado da operação |
 
 ## Como usar
 
@@ -23,7 +35,7 @@ Você gostaria de saber quanto vai custar seu pedido numa lanchonete:
 * Uma xícara de café expresso - 3,00 reais;
 * Cinco cookies com gostas de chocolates - 5,00 reais.
 
-Para isso, você quer usar o aplicativo Calculadora em seu celular, mas não sabe como. Porém, esperto como é, você primeiro seguiu todo o passo a passo [listado acima](#Como-usar), para então seguir os descritos a seguir:
+Para isso, você quer usar o aplicativo Calculadora em seu celular, mas não sabe como. Porém, esperto como é, você primeiro seguiu todo o passo a passo [listado acima](#Glossario), para então seguir os descritos a seguir:
 
 1. Clicar na tecla de número 3;
 2. Clicar na tecla do operador de soma (+);
@@ -32,5 +44,5 @@ Para isso, você quer usar o aplicativo Calculadora em seu celular, mas não sab
 
 Após isso, você obteve sua resposta (o pedido irá custar 8,00 reais) e ficou muito feliz ;).
 
-
+Obs: a construção deste guia foi um exercício do curso _How to write a software documentation_ da Udemy.
 
